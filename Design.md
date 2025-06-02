@@ -1,0 +1,1 @@
+Section for high level architecture diagrams
